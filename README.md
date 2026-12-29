@@ -23,6 +23,15 @@ whatever you throw at the town.
   now or later, at three sizes. Or type your own and the town reacts to it.
 - **Watch and meddle.** Click anyone to see their thoughts, job, family and hobbies. Post
   on the notice board, check the social map, add a new resident, or ask what happens next.
+- **Homes.** Families remodel in one of nine styles, add a room or look for a bigger house when
+  children come. You can start the work yourself. The Houses window has search, filters and
+  sorting, and one Buy button.
+- **Ask why.** Type a question such as "Why is Felix so rich?" and get the money, the life events
+  and what led to what.
+- **Storylines.** Follow what one event set off, see what could happen next, and make it happen
+  or stop it. The family tree and the social map show who belongs to whom.
+- **Save and share.** Open **Save / load** in the menu to save your whole town to a file, send it
+  to a friend, or load theirs. Your own town is kept, so you can switch back.
 
 ## Brains
 
@@ -40,3 +49,7 @@ Three.js from a CDN, so it needs an internet connection.
 Inspired by a RedNote video of an AI town. The code, cast, buildings and art here are
 original. Pokémon is a trademark of its owners. Lantern Bay isn't affiliated with or
 endorsed by them, and it uses no Pokémon logos, artwork or character names.
+
+This version includes chy-fox's additions, among them homes and remodeling, Ask why,
+storylines, the family tree and save and load:
+[chy-fox/personal-fun](https://github.com/chy-fox/personal-fun/tree/main/lantern-bay).
